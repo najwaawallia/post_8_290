@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "196930087346",
+    "firebase_url": "https://pmobfb290-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "pmobfb290",
+    "storage_bucket": "pmobfb290.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:196930087346:android:105f310b72f80407665cab",
+        "android_client_info": {
+          "package_name": "com.kiki.firebase290"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0CUHEV2zLGT-QEQXvoYg-8-Hh0hQCPtQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:196930087346:android:d089ef23b255dd79665cab",
+        "android_client_info": {
+          "package_name": "com.najwa.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0CUHEV2zLGT-QEQXvoYg-8-Hh0hQCPtQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:196930087346:android:c9f5b6f3a3afd6a6665cab",
+        "android_client_info": {
+          "package_name": "com.najwa.post_8_290"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0CUHEV2zLGT-QEQXvoYg-8-Hh0hQCPtQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
